@@ -1,5 +1,7 @@
 # ShiftRest
 
+## URL: https://shiftrest-rho.vercel.app/
+
 Sleep, light and caffeine planning for people who work nights, early starts or rotating shifts.
 
 Enter your shift times, commute and how much sleep you need. ShiftRest builds a 24-hour plan on a dial: when to sleep, when a pre-shift nap helps, when caffeine is still fine, and when to seek or avoid bright light. A second tool shows how to move your bedtime gradually when you switch onto a new schedule.
